@@ -1,5 +1,4 @@
 # 🎤 The Dev Life Anthem: *"Push It 'Til You Die"*  
-### 👨‍💻 Starring: [@DacLuc](https://github.com/DacLuc) (a.k.a. LucHD)
 
 ---
 
